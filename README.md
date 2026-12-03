@@ -1,7 +1,8 @@
 # Cancionero CIP
 
 Cancionero católico web: una lista de canciones agrupadas por momento de la misa, donde cada
-canción se ve con sus acordes, se puede **subir o bajar de tono** y **copiar** ya transpuesta.
+canción se ve con sus acordes, se puede **subir o bajar de tono** y **compartir como imagen**
+en el tono elegido.
 
 Sitio publicado: **https://camvives.github.io/cancionero/**
 
@@ -18,7 +19,7 @@ administración: **agregar una canción es agregar un archivo**.
 | `_data/categoriasOrdenadas.js` | Agrupa las canciones por categoría y define en qué orden aparecen en el índice. |
 | `indice.njk` | La portada: buscador + listado por categoría. |
 | `cancion-pagina.njk` | Plantilla de la página de cada canción (genera una por canción). |
-| `assets/transponer.js` | Renderiza los acordes en el navegador y maneja subir/bajar tono y copiar. |
+| `assets/transponer.js` | Renderiza los acordes en el navegador y maneja subir/bajar tono y compartir la canción como imagen. |
 | `assets/buscador.js` | Filtrado en vivo del índice, por título o por número de cancionero. |
 | `assets/estilos.css` | Estilos del sitio. |
 | `.github/workflows/deploy.yml` | Publica en GitHub Pages con cada push a `main`. |

@@ -12,6 +12,7 @@
   "type": "commonjs",
   "dependencies": {
     "@11ty/eleventy": "^3.1.6",
-    "chordsheetjs": "^16.1.0"
+    "chordsheetjs": "^16.1.0",
+    "html2canvas": "^1.4.1"
   }
 }

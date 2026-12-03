@@ -27,6 +27,7 @@ permalink: "canciones/{{ cancion.slug }}/index.html"
         <span>volver a la lista</span>
     </a>
     </header>
+  <div id="contenido-compartir">
     <div class="titulo-cancion">
       <h1>{{ cancion.title }}</h1>
       {% if cancion.sanpedro or cancion.buenpastor %}
@@ -36,19 +37,19 @@ permalink: "canciones/{{ cancion.slug }}/index.html"
         </span>
       {% endif %}
     </div>
-  <p>Categoría: {{ cancion.category }}</p>
-  <p>Tono actual: <span id="tono-actual">{{ cancion.key }}</span></p>
-
-  <div class="controles">
-    <button id="bajar">− Bajar tono</button>
-    <button id="subir">+ Subir tono</button>
-    <button id="copiar" class="boton-copiar">📋 Copiar</button>
+    <p>Categoría: {{ cancion.category }}</p>
+    <p>Tono actual: <span id="tono-actual">{{ cancion.key }}</span></p>
+    <div class="controles" data-html2canvas-ignore>
+      <button id="bajar">− Bajar tono</button>
+      <button id="subir">+ Subir tono</button>
+      <button id="compartir" class="boton-compartir">📤 Compartir</button>
+    </div>
+    <div id="cancion-render"></div>
   </div>
-
-  <div id="cancion-render"></div>
 
   <script id="chordpro-fuente" type="text/plain">{{ cancion.chordpro }}</script>
 
+    <script src="{{ '/assets/html2canvas.min.js' | url }}"></script>
     <script src="{{ '/assets/chordsheetjs.js' | url }}"></script>
     <script src="{{ '/assets/transponer.js' | url }}"></script>
     {% include "pwa-register.njk" %}

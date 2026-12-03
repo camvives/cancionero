@@ -64,7 +64,7 @@ p {
   color: var(--verde);
 }
 
-/* Botones de transposición y copiar (fila unificada) */
+/* Botones de transposición y compartir (fila unificada) */
 .controles {
   display: flex;
   gap: 8px;
@@ -98,7 +98,7 @@ p {
   background-color: var(--verde);
 }
 
-.boton-copiar {
+.boton-compartir {
   background-color: var(--gris);
 }
 
