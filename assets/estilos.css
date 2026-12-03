@@ -168,6 +168,18 @@ p {
   margin-bottom: 1.4em;
 }
 
+.titulo-cancion {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 0.5em;
+}
+
+.titulo-cancion h1 {
+  margin: 0;
+}
+
 .link-inicio {
   display: inline-flex;
   align-items: center;

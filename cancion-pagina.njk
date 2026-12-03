@@ -27,7 +27,15 @@ permalink: "canciones/{{ cancion.slug }}/index.html"
         <span>volver a la lista</span>
     </a>
     </header>
-    <h1>{{ cancion.title }}</h1>
+    <div class="titulo-cancion">
+      <h1>{{ cancion.title }}</h1>
+      {% if cancion.sanpedro or cancion.buenpastor %}
+        <span class="tags">
+          {% if cancion.sanpedro %}<span class="tag tag-sp" title="Cancionero San Pedro">SP {{ cancion.sanpedro }}</span>{% endif %}
+          {% if cancion.buenpastor %}<span class="tag tag-bp" title="Cancionero Buen Pastor">BP {{ cancion.buenpastor }}</span>{% endif %}
+        </span>
+      {% endif %}
+    </div>
   <p>Categoría: {{ cancion.category }}</p>
   <p>Tono actual: <span id="tono-actual">{{ cancion.key }}</span></p>
 
