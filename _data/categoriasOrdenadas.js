@@ -6,6 +6,7 @@ module.exports = () => {
   const orden = [
     "Entrada",
     "Aleluya",
+    "Gloria",
     "Post-Homilía",
     "Ofrendas",
     "Santo",
@@ -16,11 +17,11 @@ module.exports = () => {
     "María",
     "Adoración",
     "Perdón",
-    "Gloria",
     "Espíritu-Santo",
     "Cuaresma",
-    "Navidad",
     "Pascua",
+    "Adviento",
+    "Navidad",
     "Alabanza",
     "Animación"
   ];

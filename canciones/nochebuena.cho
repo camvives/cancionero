@@ -1,17 +1,33 @@
 {title: Nochebuena}
 {key: A}
 {meta: category Navidad}
+{meta: estado revisada}
 
 {start_of_verse}
 [A]Nochebuena, nochebuen[A7]a
 [D]ay para navida[E7]d
-ay m[Bm]i paloma quebradeñit[E7]a
-te [D]vendrá [E]a busca[A]r (2)
+[Bm]ay mi paloma que[E7]bradeñita
+t[D]e vendr[E]á a busca[A]r (2)
 {end_of_verse}
 
-{start_of_verse}
+{start_of_chorus}
 [E7]Te vendrá a busca[A]r
-casi[E7] al aclara[F#m]r
-[B7]charangos y guitarras palom[E7]a
+[E7]casi al aclara[F#m]r
+[B7]charangos y guit[E7]arras paloma
 par[D]a fest[E]eja[A]r
-{end_of_verse}
+{end_of_chorus}
+
+{start_of_verse}
+[A]Una estrella se h[A7]a perdido
+[D]ay, para Navid[E7]ad
+[Bm]y en la capilla d[E7]e la quebrada
+s[D]egur[E]o estar[A]á
+{start_of_verse}
+
+{start_of_chorus}
+[E7]Seguro estar[A]á
+[E7]para contempl[F#m]ar
+[B7]esta nuestra alegr[E7]ía paloma, 
+de[D] la Na[E]vida[A]d.
+{end_of_chorus}
+
